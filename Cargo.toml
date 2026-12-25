@@ -1,0 +1,23 @@
+[package]
+name = "receiptedit"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Receipt maker and invoice generator API client for ReceiptEdit: make receipts and invoices as PDF or PNG, work out totals, and look up US sales tax by ZIP code or state plus VAT and GST rates."
+homepage = "https://receiptedit.com/receipt-maker"
+documentation = "https://docs.rs/receiptedit"
+repository = "https://github.com/receiptedit/receiptedit-rust"
+readme = "README.md"
+license = "MIT"
+authors = ["ReceiptEdit <hello@receiptedit.com>"]
+keywords = ["receipt", "invoice", "sales-tax", "pdf", "vat"]
+categories = ["api-bindings", "finance", "web-programming::http-client"]
+include = ["src/**/*", "tests/**/*", "examples/**/*", "Cargo.toml", "README.md", "LICENSE", "CHANGELOG.md"]
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+ureq = "3.1"
+
+[package.metadata.docs.rs]
+all-features = true
